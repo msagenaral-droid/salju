@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Dashboard",
+  "description": "Comprehensive Instagram Analytics, Content Planner, Feed Simulator & AI Assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
